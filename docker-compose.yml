@@ -21,7 +21,7 @@ services:
       DB_URL: jdbc:postgresql://db:5432/tutoringdb
       DB_USER: tutoring
       DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in your terminal before starting Compose}
-      NOTIFICATION_URL: http://localhost:8062/mock/notifications
+      NOTIFICATION_URL: ${NOTIFICATION_URL:-http://localhost:8062/mock/notifications}
       AI_ENABLED: ${AI_ENABLED:-false}
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
       GEMINI_MODEL: ${GEMINI_MODEL:-gemini-4-hydrogen}

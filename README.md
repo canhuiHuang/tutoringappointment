@@ -1,16 +1,19 @@
-# Tutoring appointments - Milestone 4
+# Tutoring appointments - Final project
 
 Java 21, Spring Boot, React + TypeScript, PostgreSQL, and hand-written JDBC SQL.
+The backend uses a Controller, Service, and Repository layered architecture.
 
-Includes session login with BCrypt, role checks, filtered/paginated slots, booking, cancellation,
-appointment history, provider availability management, validation, global errors, and concurrency protection.
-The database uses STUDENT for customers and TUTOR for providers.
+The final project combines all four milestones:
 
-Milestone 3 adds an HTTP notification gateway and mock service, commit-then-notify,
-timeouts/retries/fallback, `/health`, `/metrics`, Docker Compose, and GitHub Actions tests.
+- Milestone 1: database design and the layered Spring Boot skeleton.
+- Milestone 2: session login with BCrypt, role checks, filtered/paginated slots, booking, cancellation,
+  appointment history, provider availability management, validation, global errors, and
+  double-booking prevention. The database uses STUDENT for customers and TUTOR for providers.
+- Milestone 3: an HTTP notification gateway and mock service, commit-then-notify,
+  timeouts/retries/fallback, logging, `/health`, `/metrics`, Docker Compose, and GitHub Actions tests.
+- Milestone 4: a Gemini/Spring AI booking assistant, confirmed writes, scheduled AI
+  reminders, and policy Q&A using SimpleVectorStore. AI is off until you supply your key.
 
-Milestone 4 adds a Gemini/Spring AI booking assistant, confirmed writes, scheduled AI
-reminders, and policy Q&A using SimpleVectorStore. AI is off until you supply your key.
 For local development, add these settings to the root `.env` and restart the backend:
 
 ```properties
@@ -262,10 +265,4 @@ Past bookings become COMPLETED when appointments are viewed.
 
 ## Submission
 
-- Milestone 4 report: [docs/CMPE172_Milestone_4.pdf](docs/CMPE172_Milestone_4.pdf)
-- Milestone 4 video: **[ADD YOUR VIDEO LINK HERE]**.
-- Include the report, repository link, and video link in the submission.
-
-Previous milestone 2 report: docs/CMPE172_Milestone_2_Report.pdf
-
-Previous milestone 2 video: https://drive.google.com/file/d/1I2d9oYg6jLG8ODiSDpyP3o9HqlT7AYmF
+- Final demo video: **[\[ADD YOUR VIDEO LINK HERE\]](https://drive.google.com/file/d/1zfVi0yWUy8KUFCzfgn3N3wgmZ6LMbzx1/view?usp=sharing)**
